@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أبو حمزة | منيو المطعم والطلب</title>
+<meta name="description" content="منيو مطعم أبو حمزة: برجر، شاورما، مشروبات وحلويات. اطلب مباشرة على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">أ</span>
+      <div>
+        <b>أبو حمزة</b>
+        <small>مشويات وبرجر</small>
+      </div>
+    </div>
+    <a class="call" href="https://wa.me/201010205071" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.36 2.3.55 3.5.55a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.19 2.4.55 3.5a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+      اطلب على واتساب
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">توصيل ٤٥ دقيقة · من ١١ ص لـ ٢ ص</p>
+  <h1>منيو أبو حمزة</h1>
+  <p class="sub">اختار أصنافك، اضغط إضافة، وابعت طلبك على واتساب في خطوة واحدة.</p>
+</section>
+
+<nav class="tabs" id="tabs" aria-label="أقسام المنيو">
+  <button class="tab is-on" data-cat="all">كل الأصناف</button>
+  <button class="tab" data-cat="burger">برجر</button>
+  <button class="tab" data-cat="shawarma">شاورما</button>
+  <button class="tab" data-cat="side">مقبلات</button>
+  <button class="tab" data-cat="drink">مشروبات</button>
+</nav>
+
+<main class="menu" id="menu" aria-live="polite"></main>
+
+<div class="bar" id="bar" hidden>
+  <div class="bar-info">
+    <span class="bar-count" id="count">٠</span>
+    <span class="bar-total" id="total">٠ ج</span>
+  </div>
+  <a class="bar-btn" id="send" href="#">اطلب على واتساب</a>
+</div>
+
+<footer class="foot">
+  <p>أبو حمزة — شارع الجمهورية، المنصورة · توصيل لكل المدينة</p>
+  <p class="small">صفحة تجريبية من أعمال <a href="https://ahmed2405717-create.github.io/ahmed-portfolio/">أحمد محمود</a></p>
+</footer>
+
+<script src="restaurant.js"></script>
+</body>
+</html>
