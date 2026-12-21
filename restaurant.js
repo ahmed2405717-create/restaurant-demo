@@ -1,16 +1,16 @@
 const MENU = [
-  { id: 1, cat: 'burger', name: 'برجر لحم مزدوج', desc: 'لحم بلدي ٢٠٠ جم، شيدر، صوص خاص، عيش بريوش', price: 145, icon: '🍔' },
-  { id: 2, cat: 'burger', name: 'برجر فراخ كرسبي', desc: 'صدور فراخ مقرمشة، مايونيز ثوم، خس وطماطم', price: 110, icon: '🍗' },
-  { id: 3, cat: 'burger', name: 'برجر نباتي', desc: 'قرص فول وحمص، جبنة نباتية، صوص طحينة', price: 95, icon: '🥬' },
-  { id: 4, cat: 'shawarma', name: 'شاورما فراخ', desc: 'عيش صاج، بطاطس، مخلل، صوص ثوم', price: 85, icon: '🌯' },
-  { id: 5, cat: 'shawarma', name: 'شاورما لحم', desc: 'لحم متبل، طحينة، بصل وبقدونس', price: 105, icon: '🥙' },
-  { id: 6, cat: 'shawarma', name: 'صحن شاورما كبير', desc: 'شاورما مع عيش وسلطة وبطاطس، يكفي اتنين', price: 190, icon: '🍽️' },
-  { id: 7, cat: 'side', name: 'بطاطس بالجبنة', desc: 'بطاطس مقرمشة مع صوص شيدر ساخن', price: 55, icon: '🍟' },
-  { id: 8, cat: 'side', name: 'أصابع موتزاريلا', desc: '٦ قطع مع صوص مارينارا', price: 65, icon: '🧀' },
-  { id: 9, cat: 'drink', name: 'ليمون بالنعناع', desc: 'طازة، من غير سكر مضاف', price: 35, icon: '🍋' },
-  { id: 10, cat: 'drink', name: 'بيبسي', desc: 'علبة ٣٣٠ مل', price: 20, icon: '🥤' },
-  { id: 11, cat: 'drink', name: 'شاي مثلج خوخ', desc: 'كوب ٤٠٠ مل', price: 40, icon: '🧊' },
-  { id: 12, cat: 'side', name: 'سلطة كول سلو', desc: 'كرنب وجزر وصوص كريمي', price: 30, icon: '🥗' }
+  { id: 1, cat: 'burger', name: 'برجر لحم مزدوج', desc: 'لحم بلدي ٢٠٠ جم، شيدر، صوص خاص، عيش بريوش', price: 145, icon: '🍔', img: 'beefburger.webp', alt: 'برجر لحم مزدوج بالجبنة' },
+  { id: 2, cat: 'burger', name: 'برجر فراخ كرسبي', desc: 'صدور فراخ مقرمشة، مايونيز ثوم، خس وطماطم', price: 110, icon: '🍗', img: 'chickenburger.webp', alt: 'برجر فراخ مقرمش' },
+  { id: 3, cat: 'burger', name: 'برجر نباتي', desc: 'قرص فول وحمص، جبنة نباتية، صوص طحينة', price: 95, icon: '🥬', img: 'veggieburger.webp', alt: 'برجر نباتي' },
+  { id: 4, cat: 'shawarma', name: 'شاورما فراخ', desc: 'عيش صاج، بطاطس، مخلل، صوص ثوم', price: 85, icon: '🌯', img: 'shawarmachick.webp', alt: 'شاورما فراخ' },
+  { id: 5, cat: 'shawarma', name: 'شاورما لحم', desc: 'لحم متبل، طحينة، بصل وبقدونس', price: 105, icon: '🥙', img: 'shawarmameat.webp', alt: 'شاورما لحم' },
+  { id: 6, cat: 'shawarma', name: 'صحن شاورما كبير', desc: 'شاورما مع عيش وسلطة وبطاطس، يكفي اتنين', price: 190, icon: '🍽️', img: 'platter.webp', alt: 'صحن شاورما' },
+  { id: 7, cat: 'side', name: 'بطاطس بالجبنة', desc: 'بطاطس مقرمشة مع صوص شيدر ساخن', price: 55, icon: '🍟', img: 'fries.webp', alt: 'بطاطس بالجبنة' },
+  { id: 8, cat: 'side', name: 'أصابع موتزاريلا', desc: '٦ قطع مع صوص مارينارا', price: 65, icon: '🧀', img: 'mozz.webp', alt: 'أصابع موتزاريلا' },
+  { id: 9, cat: 'drink', name: 'ليمون بالنعناع', desc: 'طازة، من غير سكر مضاف', price: 35, icon: '🍋', img: 'lemonade.webp', alt: 'ليمون بالنعناع' },
+  { id: 10, cat: 'drink', name: 'بيبسي', desc: 'علبة ٣٣٠ مل', price: 20, icon: '🥤', img: 'cola.webp', alt: 'كوب كولا بالتلج' },
+  { id: 11, cat: 'drink', name: 'شاي مثلج خوخ', desc: 'كوب ٤٠٠ مل', price: 40, icon: '🧊', img: 'icedtea.webp', alt: 'شاي مثلج' },
+  { id: 12, cat: 'side', name: 'سلطة كول سلو', desc: 'كرنب وجزر وصوص كريمي', price: 30, icon: '🥗', img: 'slaw.webp', alt: 'سلطة كول سلو' }
 ];
 
 const PHONE = '201010205071';
@@ -35,7 +35,7 @@ function render() {
   const items = MENU.filter((i) => activeCat === 'all' || i.cat === activeCat);
   menuEl.innerHTML = items.map((i) => `
     <article class="item">
-      <div class="thumb t-${i.cat}" aria-hidden="true">${ICONS[i.cat]}</div>
+      <img class="thumb" src="${i.img}" alt="${i.alt}" width="76" height="76" loading="lazy" decoding="async">
       <div>
         <h3>${i.name}</h3>
         <p>${i.desc}</p>

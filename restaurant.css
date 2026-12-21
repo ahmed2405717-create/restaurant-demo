@@ -48,7 +48,7 @@ h1{margin:0 0 .4rem;font-size:clamp(2rem,7vw,3rem);font-weight:800;line-height:1
   animation:pop .3s ease both;
 }
 @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.thumb{width:76px;height:76px;border-radius:12px;display:grid;place-items:center;font-size:1.6rem}
+.thumb{width:76px;height:76px;border-radius:12px;object-fit:cover;display:block;background:#241a16}
 .t-burger{background:linear-gradient(140deg,#5a2a1c,#2a1510)}
 .t-shawarma{background:linear-gradient(140deg,#4d3a1c,#241a0d)}
 .t-side{background:linear-gradient(140deg,#22422c,#0f1f15)}
